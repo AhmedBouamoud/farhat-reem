@@ -59,9 +59,9 @@ export default function RimCorner() {
         <div className={styles.left}>
           <div className={styles.badge}>✦ ركن خاص جداً</div>
           <h2 className={styles.h}>ريم<br/><em>بوعمود</em></h2>
-          <p className={styles.sub}>نجمتنا الصغيرة من أكادير 🌟</p>
+          <p className={styles.sub}>ريم، شابة من أكادير 🌟</p>
           <div className={styles.line}/>
-          <p className={styles.p}>ريم ليست مجرد اسم في هذه المنصة — هي الروح التي أشعلت فكرتها. طفلة من أكادير المغرب تحمل قلباً كبيراً وروحاً تنير كل مكان تدخله.</p>
+          <p className={styles.p}>ريم هي مصدر إلهام هذه المنصة. من أكادير، علمتنا رحلتها أن لكل شخص طريقه الخاص في التعلم والإنجاز، وأن الاحترام والدعم يفتحان أبواب المشاركة والاستقلال.</p>
           <div className={styles.quote}>
             <p className={styles.qTxt}>"قبل ريم، كنتُ أعرف الحياة. بعدها، صرتُ أفهمها. علّمتني أن أجمل ما في الوجود لا يُقاس ولا يُوصف — يُعاش فقط في حضورها."</p>
             <div className={styles.qSig}>— أ. أحمد بوعمود، والد ريم ومعلم · أكادير 🇲🇦</div>
@@ -81,7 +81,7 @@ export default function RimCorner() {
             <button className={styles.btnY} onClick={() => setShowForm(v => !v)}>
               {showForm ? '✕ إغلاق' : '📸 أضف ذكرى'}
             </button>
-            <button className={styles.btnO}>📖 قصة ريم كاملة</button>
+            <a href="#gallery" className={styles.btnO}>شاهدوا لحظات من رحلة ريم</a>
           </div>
           {showForm && <AddMemoryForm onDone={() => setShowForm(false)} />}
         </div>

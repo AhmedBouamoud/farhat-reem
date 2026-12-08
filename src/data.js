@@ -306,9 +306,28 @@ export const GALLERY = [
 ];
 
 export const STATS = [
-  { val: '1/1000', label: 'نسبة الإصابة عالمياً', src: 'الأمم المتحدة' },
-  { val: '+5000',  label: 'طفل يولد سنوياً',       src: 'الأمم المتحدة' },
-  { val: '852',    label: 'حالة موثقة بالمغرب',    src: 'المعهد الوطني للصحة' },
-  { val: '21 مارس', label: 'اليوم العالمي لمتلازمة داون', src: 'الأمم المتحدة 2012' },
-  { val: '47',     label: 'كروموسوماً — ما يجعلهم مميزين', src: 'علم الوراثة' }
+  {
+    val: '1 : 1,000–1,100',
+    label: 'تقدير عالمي بين المواليد الأحياء',
+    src: 'الأمم المتحدة',
+    sourceUrl: 'https://www.un.org/fr/observances/down-syndrome-day'
+  },
+  {
+    val: '3,000–5,000',
+    label: 'مولود حول العالم سنوياً',
+    src: 'الأمم المتحدة',
+    sourceUrl: 'https://www.un.org/fr/observances/down-syndrome-day'
+  },
+  {
+    val: '21 مارس',
+    label: 'اليوم العالمي لمتلازمة داون',
+    src: 'الأمم المتحدة',
+    sourceUrl: 'https://www.un.org/en/observances/down-syndrome-day'
+  },
+  {
+    val: '47',
+    label: 'كروموسوماً في التثلث الصبغي 21',
+    src: 'مراكز مكافحة الأمراض والوقاية منها',
+    sourceUrl: 'https://www.cdc.gov/birth-defects/about/down-syndrome.html'
+  }
 ];

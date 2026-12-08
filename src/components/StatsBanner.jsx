@@ -7,7 +7,7 @@ export default function StatsBanner() {
         <div key={i} className={styles.item}>
           <div className={styles.val}>{s.val}</div>
           <div className={styles.lbl}>{s.label}</div>
-          <div className={styles.src}>{s.src}</div>
+          <a className={styles.src} href={s.sourceUrl} target="_blank" rel="noreferrer">المصدر: {s.src} ↗</a>
         </div>
       ))}
     </div>

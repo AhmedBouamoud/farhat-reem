@@ -1,38 +1,14 @@
-import { useEffect, useRef } from 'react';
 import { STATS } from '../data';
 import styles from './Hero.module.css';
 
-function useCounter(ref, target) {
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const obs = new IntersectionObserver(([e]) => {
-      if (!e.isIntersecting) return;
-      obs.disconnect();
-      const num = parseInt(target.replace(/\D/g,''));
-      if (!num) return;
-      const suffix = target.replace(/[\d]/g,'');
-      let cur = 0;
-      const step = Math.ceil(num / 50);
-      const t = setInterval(() => {
-        cur = Math.min(cur + step, num);
-        el.textContent = cur + suffix;
-        if (cur >= num) clearInterval(t);
-      }, 30);
-    }, { threshold: 0.5 });
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, []);
-}
-
-function StatItem({ val, label, src }) {
-  const ref = useRef(null);
-  useCounter(ref, val);
+function StatItem({ val, label, src, sourceUrl }) {
   return (
     <div className={styles.statItem}>
-      <div className={styles.statVal} ref={ref}>{val}</div>
+      <div className={styles.statVal}>{val}</div>
       <div className={styles.statLabel}>{label}</div>
-      <div className={styles.statSrc}>{src}</div>
+      <a className={styles.statSrc} href={sourceUrl} target="_blank" rel="noreferrer">
+        المصدر: {src} ↗
+      </a>
     </div>
   );
 }
@@ -44,13 +20,14 @@ export default function Hero() {
       <div className={styles.blob2}/>
       <div className={styles.blob3}/>
       <div className={styles.left}>
-        <div className={styles.badge}>🎗️ منصة أطفال متلازمة داون العربي</div>
+        <div className={styles.badge}>🎗️ منصة عربية للأشخاص ذوي متلازمة داون وأسرهم</div>
         <h1 className={styles.title}>
-          أطفالنا <span className={styles.gold}>الملائكة</span><br/>
-          <span className={styles.blue}>هبةٌ</span> تستحق<br/>احتفاءً
+          مجتمعٌ يرى<br/>
+          <span className={styles.gold}>قدراتهم</span> ويحتفي<br/>
+          بحكاياتهم
         </h1>
         <p className={styles.desc}>
-          فضاء متكامل يجمع العلم والقلب — يحتفي بأطفال متلازمة داون ويدعم عائلاتهم بمعرفة حقيقية من أرقى المجلات العلمية، وتجارب ملهمة وأدوات يومية عملية.
+          معرفة موثوقة، وتجارب أسرية، وروابط نافعة تساعد على التعلم والمشاركة والعيش بكرامة — مع مساحة خاصة تحتفي برحلة ريم.
         </p>
         <div className={styles.actions}>
           <a href="#edu" className={styles.btnBlue}>🚀 ابدأ الرحلة</a>
@@ -63,12 +40,12 @@ export default function Hero() {
       <div className={styles.right}>
         <div className={styles.photoWrap}>
           <div className={styles.floatBadge}>
-            🎭 آخر إنجاز لريم<br/>
-            <small>عرض مسرحي رائع ✨</small>
+            🎭 لحظة فنية من رحلة ريم<br/>
+            <small>عرض مسرحي ✨</small>
           </div>
           <img src="/rim-stage.jpg" alt="ريم على المسرح" className={styles.mainPhoto}/>
-          <img src="/rim-paint.jpg" alt="ريم ترسم" className={`${styles.floatA}`}/>
-          <img src="/rim-pool.jpg"  alt="ريم في الماء"  className={`${styles.floatB}`}/>
+          <img src="/rim-paint.jpg" alt="ريم ترسم" className={styles.floatA}/>
+          <img src="/rim-pool.jpg" alt="ريم في الماء" className={styles.floatB}/>
         </div>
       </div>
     </section>
