@@ -4,7 +4,7 @@
 .ico { font-size:38px; margin-bottom:11px; }
 .h { font-family:var(--fd); font-size:15px; font-weight:700; color:var(--n); margin-bottom:7px; }
 .p { font-size:13px; color:var(--sf); line-height:1.7; flex:1; }
-.btn { display:inline-flex; align-items:center; gap:4px; margin-top:16px; padding:8px 17px; border-radius:22px; border:1.5px solid var(--br); color:var(--n); font-family:var(--fb); font-weight:700; font-size:12.5px; transition:all .25s; }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:4px; margin-top:16px; padding:8px 17px; border-radius:22px; border:1.5px solid var(--br); color:var(--n); background:white; font-family:var(--fb); font-weight:700; font-size:12.5px; transition:all .25s; cursor:pointer; text-decoration:none; }
 .btn:hover { background:var(--gb); color:white; border-color:transparent; }
 @media(max-width:1100px) { .grid { grid-template-columns:1fr 1fr; } }
 @media(max-width:768px) { .grid { grid-template-columns:1fr; } }
