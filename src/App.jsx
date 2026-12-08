@@ -3,6 +3,7 @@ import Navbar        from './components/Navbar';
 import Hero          from './components/Hero';
 import StatsBanner   from './components/StatsBanner';
 import Knowledge     from './components/Knowledge';
+import ParentsGuide  from './components/ParentsGuide';
 import Family        from './components/Family';
 import Videos        from './components/Videos';
 import Gallery       from './components/Gallery';
@@ -41,6 +42,7 @@ export default function App() {
       <Navbar onNavigate={navigate} currentPage={page} />
       <Hero/>
       <StatsBanner/>
+      <ParentsGuide onNavigateCenters={() => navigate('centers')}/>
       <Knowledge/>
       <Family/>
       <Videos/>
