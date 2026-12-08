@@ -47,7 +47,7 @@ export default function App() {
       <Gallery/>
       <RimCorner/>
       <Tips/>
-      <Support/>
+      <Support onNavigateCenters={() => navigate('centers')}/>
       <CTA onNavigateCenters={() => navigate('centers')} />
       <Footer/>
       <Floaters/>
