@@ -3,6 +3,7 @@ import styles from './Navbar.module.css';
 
 const LINKS = [
   { label: 'الرئيسية',   href: '#hero'    },
+  { label: 'دليل الوالدين', href: '#parents-guide' },
   { label: 'المعرفة',    href: '#edu'     },
   { label: 'العائلة',    href: '#family'  },
   { label: 'مكتبة الفرح', href: '#gallery' },
